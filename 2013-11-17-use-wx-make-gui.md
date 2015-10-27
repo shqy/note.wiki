@@ -1,4 +1,4 @@
-使用 wxWidgets 开发 GUI 应用程序
+### 使用 wxWidgets 开发 GUI 应用程序
 ===
 
 wxWidgets (http://wxwidgets.org/) 是一个 C++ 图形界面 (GUI) 程序库。
