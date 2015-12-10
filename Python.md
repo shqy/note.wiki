@@ -1,3 +1,0 @@
-
-***
-**To become a pythoner**
