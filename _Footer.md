@@ -1,0 +1,1 @@
+Pencil is better than memory.
